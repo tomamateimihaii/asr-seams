@@ -1,0 +1,15 @@
+.venv*/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*.wav
+*.mp3
+*.flac
+*.zip
+vosk-model*/
+.env*
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+build/
+dist/
